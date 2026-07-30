@@ -1,0 +1,6 @@
+{
+  "name": "البان الدوار",
+  "description": "تطبيق متجر البان الدوار للمنتجات اللبنية والغذائية والطلبات ومتابعة الشحن والإشعارات",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
